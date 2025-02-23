@@ -48,6 +48,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | NetSPI Blog | NetSPI | A blog on various Pentest, Red Team, General Offsec focused topics. | [Link](https://www.netspi.com/blog/technical/) | Pentest/Red Team in depth |
 | Hacking Articles | [Raj Chandel - Founder](https://www.linkedin.com/in/rajchandel/?originalSubdomain=in) and Others | Detailed and Summarised articles on various Pentest and Red Team topics, Offsec Tools and CTF writeups | [Link](https://www.hackingarticles.in/) | Pentest/Red Team |
 | TechMint | [Ravi Saive](https://www.linkedin.com/in/ravisaive/) | Free online community-supported publication that publishes practical and useful out-of-the-box high-quality articles on Linux, Sysadmin, Security, DevOps, Cloud Computing, Tools, and many other topics. | [Link](https://www.tecmint.com/) | Linux, Sysadmin, Security, Tools, etc |
+| InfoStealers | [Hudson Rock](https://www.hudsonrock.com/) | All-around hub about Infostealer malware topic | [Link](https://www.infostealers.com/) | Cybersecurity/IT |
 
 
 ## Cheatsheets
@@ -118,6 +119,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | CyberChef | [GCHQ](https://www.gchq.gov.uk/) | A web app for encryption, encoding, compression and data analysis  | [Link](https://gchq.github.io/CyberChef/) | Web based security analysis     |
 | HackTools | [Ludovic Coulon](https://www.linkedin.com/in/ludovic-coulon/), [Riadh BOUCHAHOUA](http://github.com/rb-x) | A web extension facilitating web application penetration tests, it includes cheatsheets as well as all the tools used during a test such as XSS payloads, Reverse shells and much more. | [Link](https://github.com/LasCC/Hack-Tools) | Web App                         |
 | HackerTarget.com | Peter Hill | An open-source security platform that provides free security tools, tutorials, cheatsheets, blogs, and researches | [Link](https://hackertarget.com/) | Open-source cybersecurity tools |
+| Hudson Rock | [Hudson Rock](https://www.hudsonrock.com/) | Free cybercrime and Infostealer intelligence toolkit | [Link](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) | Web based security analysis |
 
 
 ## Wordlists
