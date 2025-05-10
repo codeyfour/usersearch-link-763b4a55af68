@@ -30,11 +30,11 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | Name | Author(s) / Maintainer(s) | Description | Link | Type |
 | --- | --- | --- | --- | --- |
 | awesome-api-security | [André Rainho](https://twitter.com/arainho_it) |  A collection of awesome API Security tools and resources. | [Link](https://github.com/arainho/awesome-api-security) | API Security |
-| APISec University | [Dan Barahona](https://www.linkedin.com/in/rdbarahona/) & [Corey Ball](https://www.linkedin.com/in/coreyjball/) |  Provide free, high-quality education and resources on all aspects of API security that are easily accessible across the globe. | [Link](https://www.apisecuniversity.com/#courses) | Free API Security Courses |
+| APISec University | [Dan Barahona](https://www.linkedin.com/in/rdbarahona/) & [Corey Ball](https://www.linkedin.com/in/coreyjball/) |  Provides free, high-quality education and resources on all aspects of API security that are easily accessible across the globe. | [Link](https://www.apisecuniversity.com/#courses) | Free API Security Courses |
 | APISec | [APISec](https://www.apisec.ai/) | Automated Vulnerability Testing for APIs | [Link](https://www.apisec.ai/products) | API Security Testing Tool |
 | vuln-bank | [Commando-X ](https://github.com/Commando-X) | A deliberately vulnerable web application for practicing application security testing, secure code review and implementing security in CI/CD pipelines. | [Link](https://github.com/Commando-X/vuln-bank) | Web/API Lab |
-| APISec | [Krzysztof Pranczk](https://github.com/theowni) | An intentionally vulnerable Web API game for learning and training purposes dedicated to developers, ethical hackers and security engineers. | [Link](https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game) | API Lab |
-| API.guru | [Ivan Goncharov](https://twitter.com/e1goncharov) | Creates a machine-readable Wikipedia for Web APIs in the OpenAPI Specification format | [Link](https://www.apisec.ai/products) | Wikipedia for WEB APIs |
+| Damn-Vulnerable-RESTaurant-API-Game | [Krzysztof Pranczk](https://github.com/theowni) | An intentionally vulnerable Web API game for learning and training purposes dedicated to developers, ethical hackers and security engineers. | [Link](https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game) | API Lab |
+| API.guru | [Ivan Goncharov](https://twitter.com/e1goncharov) | Creates a machine-readable Wikipedia for Web APIs in the OpenAPI Specification format | [Link](https://apis.guru/) | Wikipedia for WEB APIs |
 
 
 ## Binaries
