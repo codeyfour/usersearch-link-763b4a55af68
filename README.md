@@ -35,6 +35,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | vuln-bank | [Commando-X ](https://github.com/Commando-X) | A deliberately vulnerable web application for practicing application security testing, secure code review and implementing security in CI/CD pipelines. | [Link](https://github.com/Commando-X/vuln-bank) | Web/API Lab |
 | Damn-Vulnerable-RESTaurant-API-Game | [Krzysztof Pranczk](https://github.com/theowni) | An intentionally vulnerable Web API game for learning and training purposes dedicated to developers, ethical hackers and security engineers. | [Link](https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game) | API Lab |
 | API.guru | [Ivan Goncharov](https://twitter.com/e1goncharov) | Creates a machine-readable Wikipedia for Web APIs in the OpenAPI Specification format | [Link](https://apis.guru/) | Wikipedia for WEB APIs |
+| OAuth Tools | [Curity](https://curity.io/) | A free OAuth laboratory that serves as a place for API developers to learn and explore the inner workings of OAuth and OpenID Connect, the standards used to secure API access. | [Link](https://oauth.tools/) | API & OAuth Tool |
 
 
 ## Binaries
