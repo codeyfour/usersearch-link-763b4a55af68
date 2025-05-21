@@ -36,7 +36,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | Damn-Vulnerable-RESTaurant-API-Game | [Krzysztof Pranczk](https://github.com/theowni) | An intentionally vulnerable Web API game for learning and training purposes dedicated to developers, ethical hackers and security engineers. | [Link](https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game) | API Lab |
 | API.guru | [Ivan Goncharov](https://twitter.com/e1goncharov) | Creates a machine-readable Wikipedia for Web APIs in the OpenAPI Specification format | [Link](https://apis.guru/) | Wikipedia for WEB APIs |
 | OAuth Tools | [Curity](https://curity.io/) | A free OAuth laboratory that serves as a place for API developers to learn and explore the inner workings of OAuth and OpenID Connect, the standards used to secure API access. | [Link](https://oauth.tools/) | API & OAuth Tool |
-| API-Security-Checklist | [Shieldfy](https://github.com/shieldfy) |  Checklist of the most important security countermeasures when designing, testing, and releasing your API | [Link](https://github.com/shieldfy/API-Security-Checklist) | API Security Testing Checklist |
+| API-Security-Checklist | [Shieldfy](https://github.com/shieldfy) |  Checklist of the most important security countermeasures when designing, testing, and releasing your API | [Link](https://github.com/shieldfy/API-Security-Checklist) | API Security Checklist |
 
 ## Binaries
 | Name | Author(s) / Maintainer(s) | Description | Link | Type |
