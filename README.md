@@ -81,6 +81,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 ## Cybersecurity Labs
 | Name | Author(s) / Maintainer(s) | Description | Link | Type                   |
 | --- | --- | --- | --- |------------------------|
+| BadBlood | [David Rowe](https://github.com/davidprowe) | BadBlood script fills a Microsoft Active Directory Domain with a structure and thousands of objects. The output of the tool is a domain similar to a domain in the real world. | [Link](https://github.com/davidprowe/BadBlood) | Cybersecurity Home-lab |
 | DetectionLab | [Chris Long](https://twitter.com/Centurion) | Automate the creation of a lab environment complete with security tooling and logging best practices | [Link](https://detectionlab.network/) | Cybersecurity Home-lab |
 | PortSwigger Web Security Academy | [PortSwigger](https://twitter.com/PortSwigger) | An academy with lessons and hands on lab to learn WebApp Pentesting | [Link](https://portswigger.net/web-security) | WebApp Security Lessons & Labs |
 
