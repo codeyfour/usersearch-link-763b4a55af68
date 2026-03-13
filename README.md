@@ -66,7 +66,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 ## Cheatsheets
 | Name | Author(s) / Maintainer(s) | Description | Link | Type |
 | --- | --- | --- | --- | --- |
-| HackTricks | [Carlos Polop](https://www.linkedin.com/in/carlos-polop-martin/) | A website featuring curated hacking tricks, techniques, and methodologies, spanning from network penetration testing to web penetration testing. | [Link](https://book.hacktricks.xyz/welcome/readme) | Pentest |
+| HackTricks | [Carlos Polop](https://www.linkedin.com/in/carlos-polop-martin/) | A website featuring curated hacking tricks, techniques, and methodologies, spanning from network penetration testing to web penetration testing. | [Link](https://hacktricks.wiki/en/index.html) | Pentest |
 | pentestmonkey | [pentestmonkey](https://twitter.com/pentestmonkey) | Contains pentest blogs, tools, and cheatsheets | [Link](https://pentestmonkey.net/) | Pentest |
 | Active Directory Exploitation Cheat Sheet | [Nikos Katsiopis](https://twitter.com/S1ckB0y1337) | A cheat sheet that contains common enumeration and attack methods for Windows Active Directory. | [Link](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | Active Directory |
 | OSCP Cheatsheet | [Sai Sathvik](https://twitter.com/nullshock1) | OSCP cheatsheets to prepare effectively for the certification | [Link](https://github.com/saisathvik1/OSCP-Cheatsheet) | OSCP |
