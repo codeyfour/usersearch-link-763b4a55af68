@@ -196,7 +196,10 @@ I appreciate your contributions to Pentest-Resources-Cheat-Sheets and look forwa
 
 If you would like to discuss improvements, please open an issue on the GitHub repository or reach out to me via [LinkedIn](https://www.linkedin.com/in/ha-bib/)
 
+## Disclaimer
 
-### Note
+This repository is intended for educational purposes, authorized security testing, and defensive research only.
 
-Some of these websites and github repos are open-source. Contributors not mentioned are credited on each projects' official page.
+Do not use any techniques, commands, or examples in this repository against systems you do not own or do not have explicit permission to test. The **author assumes no liability for misuse**.
+
+Addditionally, some of the websites and github repos listed in this repository are open-source. Contributors not mentioned are credited on each projects' official page.
