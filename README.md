@@ -134,6 +134,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | HackTools | [Ludovic Coulon](https://www.linkedin.com/in/ludovic-coulon/), [Riadh BOUCHAHOUA](http://github.com/rb-x) | A web extension facilitating web application penetration tests, it includes cheatsheets as well as all the tools used during a test such as XSS payloads, Reverse shells and much more. | [Link](https://github.com/LasCC/Hack-Tools) | Web App                         |
 | HackerTarget.com | Peter Hill | An open-source security platform that provides free security tools, tutorials, cheatsheets, blogs, and researches | [Link](https://hackertarget.com/) | Open-source cybersecurity tools |
 | Hudson Rock | [Hudson Rock](https://www.hudsonrock.com/) | Free cybercrime and Infostealer intelligence toolkit | [Link](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) | Web based security analysis |
+| Opsis | Opsis LLC | Finds the accounts linked to an email address, username or domain across 1000+ source modules (freemium) | [Link](https://useopsis.com/) | Web based OSINT |
 
 
 ## Wordlists
