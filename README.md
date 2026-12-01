@@ -61,6 +61,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | Hacking Articles | [Raj Chandel - Founder](https://www.linkedin.com/in/rajchandel/?originalSubdomain=in) and Others | Detailed and Summarised articles on various Pentest and Red Team topics, Offsec Tools and CTF writeups | [Link](https://www.hackingarticles.in/) | Pentest/Red Team |
 | TechMint | [Ravi Saive](https://www.linkedin.com/in/ravisaive/) | Free online community-supported publication that publishes practical and useful out-of-the-box high-quality articles on Linux, Sysadmin, Security, DevOps, Cloud Computing, Tools, and many other topics. | [Link](https://www.tecmint.com/) | Linux, Sysadmin, Security, Tools, etc |
 | InfoStealers | [Hudson Rock](https://www.hudsonrock.com/) | All-around hub about Infostealer malware topic | [Link](https://www.infostealers.com/) | Cybersecurity/IT |
+| Dark Radar Reports | [Dark Radar](https://darkradar.com/) | Monthly infostealer and ransomware analysis, globally and by country | [Link](https://darkradar.com/reports) | Cybersecurity/IT |
 
 
 ## Cheatsheets
