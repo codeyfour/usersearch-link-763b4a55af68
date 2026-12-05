@@ -78,7 +78,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 ## CTF Write-ups & Videos
 | Name | Author(s) / Maintainer(s) | Description | Link | Type      |
 | --- | --- | --- | --- |-----------|
-| IppSec | [IppSec](https://twitter.com/ippsec) | IppSec's website that helps streamline your search for his YouTube videos and courses on HTB walkthroughs and techniques | [Link](https://ippsec.rocks/?#) | videos    |
+| IppSec | [IppSec](https://twitter.com/ippsec) | IppSec's website helps you streamline your search for his YouTube videos and courses on HTB walkthroughs and techniques | [Link](https://ippsec.rocks/?#) | videos |
 | 0xdf hacks stuff | [0xdf](https://twitter.com/0xdf) | 0xdf's website with detailed write-ups on HTB machines | [Link](https://0xdf.gitlab.io/) | write-ups |
 
 
@@ -100,6 +100,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | Name | Author(s) / Maintainer(s) | Description | Link | Type |
 | --- | --- | --- | --- | --- |
 | Red Team Notes | [Mantvydas Baranauskas](https://www.linkedin.com/in/mantvydasb/) | A list of red teaming and penetration testing notes on various tools and techniques utilized by penetration testers, red teams, and real adversaries. | [Link](https://www.ired.team/) | Red team/Pentest notes |
+| Jellykit | [Abhinav](https://x.com/AbhinavXJ) | A local toolbox for images, PDFs, data and code. Privacy tools included and everything is processed in your browser. | [Link](https://jellykit.site/) | Toolbox |
 | The Hacker Recipes | [Charlie Bromberg](https://twitter.com/_nwodtuhs) | Provides technical guides on various hacking topics as well as advanced topics such as Active Directory and Web services. | [Link](https://www.thehacker.recipes/) | Ethical Hacking guide |
 | Hackersploit | [Hackersploit](https://twitter.com/hackersploit?lang=en) | Video content on Red Team, Blue Team, Android Sec, CTF Writeup, Bug Bounty | [Link](https://hackersploit.org/) | Red/Blue Team, Webapp, Android, Bug Bounty |
 | Awesome Pentest | [Nick Raienko](https://www.linkedin.com/in/nick-raienko-8b907895/) | A collection of awesome penetration testing resources, tools and other shiny things | [Link](https://github.com/enaqx/awesome-pentest) | Penetration testing and offensive cybersecurity |
