@@ -137,6 +137,7 @@ The goal of this project is to centralize **pertinent** and **most used** pentes
 | HackerTarget.com | Peter Hill | An open-source security platform that provides free security tools, tutorials, cheatsheets, blogs, and researches | [Link](https://hackertarget.com/) | Open-source cybersecurity tools |
 | Hudson Rock | [Hudson Rock](https://www.hudsonrock.com/) | Free cybercrime and Infostealer intelligence toolkit | [Link](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) | Web based security analysis |
 | Opsis | Opsis LLC | Finds the accounts linked to an email address, username or domain across 1000+ source modules (freemium) | [Link](https://useopsis.com/) | Web based OSINT |
+| UserSearch | Analytix Labs Ltd | Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid. | [Link](https://usersearch.com/) | Web based OSINT |
 
 
 ## Wordlists
